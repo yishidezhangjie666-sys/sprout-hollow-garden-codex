@@ -1,0 +1,6 @@
+[
+  {"name":"1-garden.jpg","query":"?shot=play","width":1280,"height":800,"ready":"window.__shotReady === true"},
+  {"name":"2-welcome.jpg","query":"?shot=start","width":1280,"height":800,"ready":"window.__shotReady === true"},
+  {"name":"3-harvest.jpg","query":"?shot=harvest","width":1280,"height":800,"ready":"window.__shotReady === true"},
+  {"name":"4-season.jpg","query":"?shot=end","width":1280,"height":800,"ready":"window.__shotReady === true"}
+]
